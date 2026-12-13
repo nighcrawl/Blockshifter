@@ -8,13 +8,13 @@ Stable tag: 0.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Turn the Gallery, Group and Query Loop blocks you already use into a carousel or a masonry grid. One toggle. No new block, no lock-in.
+Turn the Gallery, Group and Query Loop blocks you already use into a carousel or a masonry grid. One toggle, and your blocks stay native.
 
 == Description ==
 
-You want a carousel of photos, a slider of your latest posts, or a masonry grid. Usually that means installing a slider plugin with its own block, its own settings screen and its own way of storing your content. Remove that plugin later and your sliders are gone.
+A carousel of photos, a slider of your latest posts, a masonry grid: build them from the blocks you already know.
 
-**Blockshifter works the other way around.** Select a block you already use (Gallery, Group or Query Loop), open its sidebar, flip the **Carousel** or **Masonry** toggle, publish. The block stays a 100% native WordPress block: you keep editing it exactly as before, and the editor shows a live preview of the result.
+Select a block you already use (Gallery, Group or Query Loop), open its sidebar, flip the **Carousel** or **Masonry** toggle, publish. The block stays a 100% native WordPress block: you keep editing it exactly as before, and the editor shows a live preview of the result.
 
 **Try it in your browser first:** click **Live Preview** at the top of this page. A demo site opens with a Gallery carousel, a Gallery masonry grid and a carousel of latest posts, ready to edit.
 
@@ -25,7 +25,7 @@ You want a carousel of photos, a slider of your latest posts, or a masonry grid.
 * **A masonry photo wall** from a Gallery block, using its own native Columns and Gap settings.
 * **A masonry grid of cards, testimonials or posts** from a Group or a Query Loop.
 
-= No lock-in =
+= Your content stays yours =
 
 Blockshifter never creates its own block type and never rewrites your content. It only changes how the block is displayed on the front end. Deactivate it, and your Gallery is a regular Gallery again, your Query Loop a regular list of posts. Nothing to migrate, nothing broken.
 
@@ -66,7 +66,7 @@ add_filter( 'blockshifter/masonry/allowed_blocks', function( $blocks ) {
 
 Nothing breaks. Blockshifter only changes the front-end display of native blocks; it never creates its own block type. Once deactivated, a shifted Gallery is displayed as a regular Gallery, a shifted Query Loop as a regular list of posts.
 
-= Do I need to learn a new block or page builder? =
+= Do I need to learn a new block? =
 
 No. You keep using the Gallery, Group and Query Loop blocks. Blockshifter only adds a "Blockshifter Carousel" and a "Blockshifter Masonry" panel to their sidebar.
 
