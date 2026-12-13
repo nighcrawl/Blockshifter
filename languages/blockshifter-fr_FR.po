@@ -1,0 +1,180 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Blockshifter 0.4.0\n"
+"Report-Msgid-Bugs-To: https://github.com/nighcrawl/Blockshifter/issues\n"
+"Last-Translator: Ange Chierchia\n"
+"Language-Team: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-13T23:21:16+00:00\n"
+"PO-Revision-Date: 2026-12-13 23:30+0100\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: blockshifter\n"
+
+#. Plugin Name of the plugin
+#: blockshifter.php
+#: includes/class-telemetry.php:70
+msgid "Blockshifter"
+msgstr "Blockshifter"
+
+#. Description of the plugin
+#: blockshifter.php
+msgid "Transform native Gutenberg blocks into alternate display variants without leaving the editor."
+msgstr "Transformez les blocs Gutenberg natifs en variantes d’affichage alternatives sans quitter l’éditeur."
+
+#. Author of the plugin
+#: blockshifter.php
+msgid "Ange Chierchia"
+msgstr "Ange Chierchia"
+
+#: includes/class-telemetry.php:69
+#: includes/class-telemetry.php:88
+msgid "Blockshifter — Telemetry"
+msgstr "Blockshifter — Télémétrie"
+
+#: includes/class-telemetry.php:91
+msgid "This anonymous data helps us understand which Blockshifter modules are actually used, so we can prioritize what to build next. No personal data, no URL, no page content is ever sent."
+msgstr "Ces données anonymes nous aident à comprendre quels modules Blockshifter sont réellement utilisés, afin de prioriser les prochains développements. Aucune donnée personnelle, aucune URL et aucun contenu de page ne sont jamais envoyés."
+
+#: includes/class-telemetry.php:101
+msgid "Share anonymous usage statistics with the Blockshifter developers"
+msgstr "Partager des statistiques d’utilisation anonymes avec les développeurs de Blockshifter"
+
+#: includes/class-telemetry.php:105
+msgid "Save"
+msgstr "Enregistrer"
+
+#: includes/class-telemetry.php:109
+msgid "Privacy policy"
+msgstr "Politique de confidentialité"
+
+#: includes/class-telemetry.php:133
+msgid "Help us improve Blockshifter: share anonymous usage statistics (plugin, WordPress and PHP version, and which modules are enabled — no personal data, no content from your site)."
+msgstr "Aidez-nous à améliorer Blockshifter : partagez des statistiques d’utilisation anonymes (versions de l’extension, de WordPress et de PHP, et modules activés — aucune donnée personnelle, aucun contenu de votre site)."
+
+#: includes/class-telemetry.php:140
+msgid "Enable"
+msgstr "Activer"
+
+#: includes/class-telemetry.php:141
+msgid "No thanks"
+msgstr "Non merci"
+
+#: includes/class-telemetry.php:143
+msgid "Learn more"
+msgstr "En savoir plus"
+
+#: includes/class-telemetry.php:156
+msgid "You are not allowed to do this."
+msgstr "Vous n’avez pas l’autorisation d’effectuer cette action."
+
+#: includes/class-telemetry.php:218
+msgid "Once Weekly"
+msgstr "Une fois par semaine"
+
+#: includes/class-telemetry.php:331
+msgid "Blockshifter may send, only if explicitly enabled in its settings, anonymous usage statistics: a random installation identifier, the Blockshifter/WordPress/PHP version, and which Blockshifter modules (Carousel, Masonry...) are detected on the site. No URL, no page content and no data that could identify the site or its users is ever sent. See the full privacy policy: https://blockshifter.dev/privacy.html"
+msgstr "Blockshifter peut envoyer, uniquement si cette option est explicitement activée dans ses réglages, des statistiques d’utilisation anonymes : un identifiant d’installation aléatoire, les versions de Blockshifter, WordPress et PHP, et les modules Blockshifter (Carrousel, Mosaïque…) détectés sur le site. Aucune URL, aucun contenu de page et aucune donnée permettant d’identifier le site ou ses utilisateurs ne sont jamais envoyés. Consultez la politique de confidentialité complète : https://blockshifter.dev/privacy.html"
+
+#: build/frontend/carousel-init.js:1
+msgid "Previous slide"
+msgstr "Diapositive précédente"
+
+#: build/frontend/carousel-init.js:1
+msgid "Next slide"
+msgstr "Diapositive suivante"
+
+#: build/frontend/carousel-init.js:1
+msgid "Go to first slide"
+msgstr "Aller à la première diapositive"
+
+#: build/frontend/carousel-init.js:1
+msgid "Go to last slide"
+msgstr "Aller à la dernière diapositive"
+
+#. translators: %s: slide number.
+#: build/frontend/carousel-init.js:3
+#, js-format
+msgid "Go to slide %s"
+msgstr "Aller à la diapositive %s"
+
+#. translators: %s: page number.
+#: build/frontend/carousel-init.js:5
+#, js-format
+msgid "Go to page %s"
+msgstr "Aller à la page %s"
+
+#: build/frontend/carousel-init.js:5
+msgid "Start autoplay"
+msgstr "Démarrer la lecture automatique"
+
+#: build/frontend/carousel-init.js:5
+msgid "Pause autoplay"
+msgstr "Mettre en pause la lecture automatique"
+
+#. translators: ARIA role description of the carousel container.
+#: build/frontend/carousel-init.js:7
+msgid "carousel"
+msgstr "carrousel"
+
+#. translators: ARIA role description of a single slide.
+#: build/frontend/carousel-init.js:9
+msgid "slide"
+msgstr "diapositive"
+
+#: build/frontend/carousel-init.js:9
+msgid "Select a slide to show"
+msgstr "Sélectionnez une diapositive à afficher"
+
+#. translators: 1: current slide number, 2: total number of slides.
+#: build/frontend/carousel-init.js:11
+#, js-format
+msgid "%s of %s"
+msgstr "%s sur %s"
+
+#: build/index.js:1
+msgid "Blockshifter Carousel"
+msgstr "Carrousel Blockshifter"
+
+#: build/index.js:1
+msgid "Autoplay"
+msgstr "Lecture automatique"
+
+#: build/index.js:1
+msgid "Loop"
+msgstr "Boucle"
+
+#: build/index.js:1
+msgid "Slides per view"
+msgstr "Diapositives par vue"
+
+#: build/index.js:1
+msgid "Blockshifter Masonry"
+msgstr "Mosaïque Blockshifter"
+
+#: build/index.js:1
+msgid "Columns"
+msgstr "Colonnes"
+
+#: build/index.js:1
+msgid "Enable Carousel mode"
+msgstr "Activer le mode carrousel"
+
+#: build/index.js:1
+msgid "Visible slides per page"
+msgstr "Diapositives visibles par page"
+
+#: build/index.js:1
+msgid "Infinite loop"
+msgstr "Boucle infinie"
+
+#: build/index.js:1
+msgid "Enable Masonry mode"
+msgstr "Activer le mode mosaïque"
+
+#: build/index.js:1
+msgid "Uses the Gallery block’s own Columns and spacing settings."
+msgstr "Utilise les réglages de colonnes et d’espacement du bloc Galerie."

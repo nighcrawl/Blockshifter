@@ -71,6 +71,10 @@ final class Blockshifter_Assets {
 				true
 			);
 
+			if ( in_array( 'wp-i18n', $asset['dependencies'], true ) ) {
+				wp_set_script_translations( $handle, 'blockshifter', "{$plugin_dir}languages" );
+			}
+
 			if ( file_exists( "{$plugin_dir}{$base}.css" ) ) {
 				wp_register_style(
 					$handle,
