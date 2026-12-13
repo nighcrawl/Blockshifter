@@ -88,6 +88,30 @@ final class AssetsTest extends TestCase {
 		Blockshifter_Assets::register_frontend_assets( $plugin_dir, 'https://example.test/plugin/' );
 	}
 
+	public function test_loads_script_translations_when_the_front_end_script_uses_wp_i18n(): void {
+		$plugin_dir = $this->make_plugin_dir( array( 'fake' ), false, array( 'wp-i18n' ) );
+		Blockshifter_Module_Registry::register( $this->make_fake_module() );
+
+		Functions\expect( 'wp_register_script' )->once();
+		Functions\expect( 'wp_set_script_translations' )->once()->with(
+			'blockshifter-fake-frontend',
+			'blockshifter',
+			"{$plugin_dir}languages"
+		);
+
+		Blockshifter_Assets::register_frontend_assets( $plugin_dir, 'https://example.test/plugin/' );
+	}
+
+	public function test_does_not_load_script_translations_when_the_front_end_script_has_no_strings(): void {
+		$plugin_dir = $this->make_plugin_dir( array( 'fake' ), false );
+		Blockshifter_Module_Registry::register( $this->make_fake_module() );
+
+		Functions\expect( 'wp_register_script' )->once();
+		Functions\expect( 'wp_set_script_translations' )->never();
+
+		Blockshifter_Assets::register_frontend_assets( $plugin_dir, 'https://example.test/plugin/' );
+	}
+
 	public function test_registers_the_script_without_a_style_when_the_module_has_no_built_css(): void {
 		$plugin_dir = $this->make_plugin_dir( array( 'fake' ), false );
 		Blockshifter_Module_Registry::register( $this->make_fake_module() );
@@ -156,14 +180,14 @@ final class AssetsTest extends TestCase {
 	 *
 	 * @param string[] $built_slugs
 	 */
-	private function make_plugin_dir( array $built_slugs, bool $with_css ): string {
+	private function make_plugin_dir( array $built_slugs, bool $with_css, array $dependencies = array( 'wp-dom-ready' ) ): string {
 		$plugin_dir = sys_get_temp_dir() . '/blockshifter-assets-test-' . uniqid() . '/';
 		mkdir( $plugin_dir . 'build/frontend', 0777, true );
 
 		foreach ( $built_slugs as $slug ) {
 			file_put_contents(
 				"{$plugin_dir}build/frontend/{$slug}-init.asset.php",
-				"<?php return array( 'dependencies' => array( 'wp-dom-ready' ), 'version' => 'abc123' );"
+				'<?php return ' . var_export( array( 'dependencies' => $dependencies, 'version' => 'abc123' ), true ) . ';'
 			);
 
 			if ( $with_css ) {

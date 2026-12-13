@@ -9,6 +9,7 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       blockshifter
+ * Domain Path:       /languages
  *
  * @package Blockshifter
  */
@@ -42,6 +43,8 @@ register_deactivation_hook( BLOCKSHIFTER_PLUGIN_FILE, array( 'Blockshifter_Telem
 add_action(
 	'init',
 	static function () {
+		load_plugin_textdomain( 'blockshifter', false, dirname( plugin_basename( BLOCKSHIFTER_PLUGIN_FILE ) ) . '/languages' );
+
 		Blockshifter_Module_Registry::register( new Blockshifter_Carousel_Transform() );
 		Blockshifter_Module_Registry::register( new Blockshifter_Masonry_Transform() );
 	},
@@ -70,6 +73,8 @@ add_action(
 			$asset['version'],
 			true
 		);
+
+		wp_set_script_translations( 'blockshifter-editor', 'blockshifter', BLOCKSHIFTER_PLUGIN_DIR . 'languages' );
 
 		wp_add_inline_script( 'blockshifter-editor', Blockshifter_Assets::editor_target_blocks_script(), 'before' );
 	}

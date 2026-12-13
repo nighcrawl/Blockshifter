@@ -28,6 +28,7 @@ cp uninstall.php "$PACKAGE_DIR/"
 cp readme.txt "$PACKAGE_DIR/"
 cp -R includes "$PACKAGE_DIR/includes"
 cp -R build "$PACKAGE_DIR/build"
+cp -R languages "$PACKAGE_DIR/languages"
 
 ZIP_PATH="$DIST_DIR/blockshifter-$VERSION.zip"
 rm -f "$ZIP_PATH"

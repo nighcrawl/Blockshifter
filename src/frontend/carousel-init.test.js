@@ -23,6 +23,18 @@ describe( 'mountCarousels', () => {
 		expect( Splide ).toHaveBeenCalledTimes( 2 );
 	} );
 
+	it( 'passes translatable ARIA labels to Splide', () => {
+		document.body.innerHTML = '<div class="splide"></div>';
+
+		mountCarousels();
+
+		expect( Splide.mock.calls[ 0 ][ 1 ].i18n ).toMatchObject( {
+			prev: 'Previous slide',
+			next: 'Next slide',
+			slideLabel: '%s of %s',
+		} );
+	} );
+
 	it( 'does nothing when there are no carousels on the page', () => {
 		document.body.innerHTML = '<div class="not-splide"></div>';
 
